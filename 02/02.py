@@ -26,8 +26,10 @@ def solve(p: str, s: str) -> int:
 with open('input.txt', 'r') as f:
     s = "roygbv"
     for l in f:
+    	# part 1
         print(solve(l.strip(), s))
         # part 2
         p = rearrange(l.strip(), s)
-        print(p)
+        # print(p)
         print(solve(p, s))
+
